@@ -1,0 +1,14 @@
+{
+  "name": "developmentproofs2",
+  "version": "1.0.0",
+  "description": "Project development proofs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Osiris Alvarez",
+  "license": "MIT",
+  "dependencies": {
+    "@osiris99/mandatoryfilesexistance" : "latest"
+  }
+}
